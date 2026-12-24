@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JBMR Car's Jaipur | Luxury Self-Drive & Chauffeur Rentals</title>
+  <meta name="description" content="JBMR Car's Jaipur (@jbmrcars) — Self-Drive & Taxi Service at Gurjar Ki Thadi, Jaipur. Starting at ₹999/day." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel (Luxury Serif), Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#070708',
+            charcoal: '#0f0f12',
+            surface: '#141418',
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3E5AB',
+              dim: '#AA8824',
+              muted: 'rgba(212, 175, 55, 0.14)'
+            },
+            ivory: '#F5F2EB'
+          },
+          fontFamily: {
+            serif: ['Cinzel', 'Playfair Display', 'serif'],
+            display: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #070708;
+      color: #F5F2EB;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #9E7B1C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+
+    .gold-border-hover:hover {
+      border-color: rgba(212, 175, 55, 0.75);
+      box-shadow: 0 12px 40px -15px rgba(212, 175, 55, 0.2);
+    }
+
+    .glass-nav {
+      background: rgba(7, 7, 8, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.16);
+    }
+
+    .hero-overlay {
+      background:
+        radial-gradient(circle at 75% 35%, rgba(212, 175, 55, 0.10), transparent 45%),
+        linear-gradient(180deg, rgba(7,7,8,0.65) 0%, rgba(7,7,8,0.82) 55%, #070708 100%);
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(135deg, #D4AF37 0%, #B89328 100%);
+      color: #070708;
+      border-color: #D4AF37;
+      font-weight: 600;
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.85) sepia(0.35) saturate(3) hue-rotate(10deg);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Sticky Luxury Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass-nav">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full gold-border flex items-center justify-center bg-charcoal group-hover:bg-gold/10 transition">
+          <span class="font-serif text-gold text-lg font-bold tracking-wider">J</span>
+        </div>
+        <div>
+          <p class="font-serif text-lg sm:text-xl tracking-[0.18em] gold-gradient-text font-semibold leading-none">JBMR</p>
+          <p class="text-[10px] tracking-[0.26em] text-ivory/60 uppercase mt-1">Car's Jaipur</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-9 text-xs tracking-[0.2em] uppercase text-ivory/75">
+        <a href="#services" class="hover:text-gold transition">Services</a>
+        <a href="#fleet" class="hover:text-gold transition">The Fleet</a>
+        <a href="#process" class="hover:text-gold transition">Experience</a>
+        <a href="#book" class="hover:text-gold transition">Concierge</a>
+      </nav>
+
+      <a href="#book" class="inline-flex items-center gap-2 px-5 py-2.5 text-xs uppercase tracking-[0.2em] font-semibold bg-gold text-obsidian hover:bg-gold-light transition rounded-sm">
+        Reserve Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+    <img
+      src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=80"
+      alt="Luxury car at dusk"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-45"
+    />
+    <div class="absolute inset-0 hero-overlay"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full py-16">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full gold-border bg-charcoal/70 mb-7">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          <span class="text-xs tracking-[0.14em] text-gold-light">जय बाबा मोहन राम JBMR • Jaipur</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl leading-[1.1] tracking-wide font-semibold text-ivory">
+          Drive Jaipur in <span class="gold-gradient-text italic font-display font-medium">Timeless</span> Luxury.
+        </h1>
+
+        <p class="mt-6 text-ivory/70 text-base sm:text-lg max-w-xl leading-relaxed font-light">
+          Curated self-drive vehicles and chauffeur-driven taxi service stationed at
+          <span class="text-ivory font-normal">Gurjar Ki Thadi (गुर्जर की थड़ी), Jaipur</span>.
+          Immaculate cars, transparent pricing, and 24/7 concierge support.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a href="#fleet" class="inline-flex items-center gap-2.5 px-8 py-4 bg-gold text-obsidian text-xs uppercase tracking-[0.22em] font-semibold hover:bg-gold-light transition rounded-sm">
+            Explore Fleet
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#book" class="inline-flex items-center gap-2.5 px-8 py-4 gold-border bg-obsidian/60 text-gold-light text-xs uppercase tracking-[0.22em] hover:bg-gold/10 transition rounded-sm">
+            Starting at ₹999 / Day
+          </a>
+        </div>
+
+        <!-- Stats Row -->
+        <div class="mt-16 grid grid-cols-3 gap-6 max-w-lg pt-8 border-t border-gold/20">
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl gold-gradient-text font-semibold">₹999</p>
+            <p class="text-[11px] uppercase tracking-[0.16em] text-ivory/55 mt-1">Starting / Day</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl gold-gradient-text font-semibold">1,250+</p>
+            <p class="text-[11px] uppercase tracking-[0.16em] text-ivory/55 mt-1">IG Community</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl gold-gradient-text font-semibold">24/7</p>
+            <p class="text-[11px] uppercase tracking-[0.16em] text-ivory/55 mt-1">Concierge</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-24 bg-charcoal border-y border-gold/15">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-xs uppercase tracking-[0.3em] text-gold mb-3">Bespoke Mobility</p>
+        <h2 class="font-serif text-3xl sm:text-4xl tracking-wide text-ivory">Our Signature Services</h2>
+        <div class="w-16 h-px bg-gold/60 mx-auto mt-5"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Self Drive Card -->
+        <div class="p-8 sm:p-10 bg-surface gold-border gold-border-hover transition duration-300 rounded-sm">
+          <div class="w-12 h-12 rounded-sm bg-gold/10 border border-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="key-round" class="w-6 h-6 text-gold"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-ivory tracking-wide mb-3">Self-Drive Rentals</h3>
+          <p class="text-ivory/65 leading-relaxed font-light mb-6">
+            Command the road on your own schedule. Clean, sanitized hatchbacks, sedans, and SUVs available for hourly, daily, or weekend escapes from Jaipur.
+          </p>
+          <ul class="space-y-2.5 text-sm text-ivory/80">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> Zero hidden charges — starting ₹999</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> Quick DL & ID verification</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> Gurjar Ki Thadi pickup & doorstep options</li>
+          </ul>
+        </div>
+
+        <!-- Chauffeur / Taxi Card -->
+        <div class="p-8 sm:p-10 bg-surface gold-border gold-border-hover transition duration-300 rounded-sm">
+          <div class="w-12 h-12 rounded-sm bg-gold/10 border border-gold/30 flex items-center justify-center mb-6">
+            <i data-lucide="shield-check" class="w-6 h-6 text-gold"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-ivory tracking-wide mb-3">Chauffeur & Taxi Service</h3>
+          <p class="text-ivory/65 leading-relaxed font-light mb-6">
+            Sit back in comfort with experienced, courteous drivers for Jaipur airport transfers, wedding convoys, corporate travel, and outstation Rajasthan tours.
+          </p>
+          <ul class="space-y-2.5 text-sm text-ivory/80">
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> Professional uniformed drivers</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> One-way & round-trip outstation packages</li>
+            <li class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 text-gold"></i> Event, wedding & VIP fleet bookings</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fleet Section -->
+  <section id="fleet" class="py-24 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <p class="text-xs uppercase tracking-[0.3em] text-gold mb-3">All Cars Available</p>
+          <h2 class="font-serif text-3xl sm:text-4xl tracking-wide text-ivory">The Collection</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2.5">
+          <button data-filter="all" class="filter-btn active px-5 py-2 text-xs uppercase tracking-[0.18em] gold-border text-ivory/80 rounded-sm transition">All</button>
+          <button data-filter="hatchback" class="filter-btn px-5 py-2 text-xs uppercase tracking-[0.18em] gold-border text-ivory/80 rounded-sm transition">Hatchback</button>
+          <button data-filter="sedan" class="filter-btn px-5 py-2 text-xs uppercase tracking-[0.18em] gold-border text-ivory/80 rounded-sm transition">Sedan</button>
+          <button data-filter="suv" class="filter-btn px-5 py-2 text-xs uppercase tracking-[0.18em] gold-border text-ivory/80 rounded-sm transition">SUV</button>
+        </div>
+      </div>
+
+      <div id="fleetGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- 3-Step Experience -->
+  <section id="process" class="py-24 bg-charcoal border-y border-gold/15">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <p class="text-xs uppercase tracking-[0.3em] text-gold mb-3">Seamless Process</p>
+        <h2 class="font-serif text-3xl sm:text-4xl tracking-wide text-ivory">Book in Three Steps</h2>
+        <div class="w-16 h-px bg-gold/60 mx-auto mt-5"></div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 bg-surface/60 gold-border rounded-sm">
+          <span class="font-serif text-4xl text-gold/40">01</span>
+          <h3 class="font-serif text-xl text-ivory mt-4 mb-2">Select Your Vehicle</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed font-light">Choose between self-drive or chauffeur service and pick your preferred hatchback, sedan, or SUV.</p>
+        </div>
+        <div class="p-8 bg-surface/60 gold-border rounded-sm">
+          <span class="font-serif text-4xl text-gold/40">02</span>
+          <h3 class="font-serif text-xl text-ivory mt-4 mb-2">Confirm on WhatsApp</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed font-light">Submit your dates below to generate an instant booking message directly to the JBMR concierge desk.</p>
+        </div>
+        <div class="p-8 bg-surface/60 gold-border rounded-sm">
+          <span class="font-serif text-4xl text-gold/40">03</span>
+          <h3 class="font-serif text-xl text-ivory mt-4 mb-2">Collect & Drive</h3>
+          <p class="text-sm text-ivory/65 leading-relaxed font-light">Pick up your freshly detailed vehicle at Gurjar Ki Thadi, Jaipur, and enjoy a smooth journey.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Concierge / Booking Section -->
+  <section id="book" class="py-24 bg-obsidian">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8">
+      <div class="text-center mb-12">
+        <p class="text-xs uppercase tracking-[0.3em] text-gold mb-3">Direct Concierge</p>
+        <h2 class="font-serif text-3xl sm:text-4xl tracking-wide text-ivory">Reserve Your Drive</h2>
+        <p class="text-sm text-ivory/60 mt-3 font-light">Instant confirmation via WhatsApp • Gurjar Ki Thadi, Jaipur</p>
+      </div>
+
+      <form id="bookingForm" class="bg-charcoal gold-border p-7 sm:p-10 rounded-sm space-y-6">
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Full Name</label>
+            <input type="text" id="custName" required placeholder="e.g. Aarav Sharma"
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory placeholder-ivory/35 focus:outline-none focus:border-gold transition rounded-sm" />
+          </div>
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Phone Number</label>
+            <input type="tel" id="custPhone" required placeholder="+91 XXXXX XXXXX"
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory placeholder-ivory/35 focus:outline-none focus:border-gold transition rounded-sm" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Service Type</label>
+            <select id="serviceType"
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold transition rounded-sm">
+              <option value="Self Drive">Self Drive</option>
+              <option value="Taxi / With Driver">Taxi / With Driver</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Preferred Car</label>
+            <select id="carSelect"
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold transition rounded-sm"></select>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Pickup Date</label>
+            <input type="date" id="pickupDate" required
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold transition rounded-sm" />
+          </div>
+          <div>
+            <label class="block text-[11px] uppercase tracking-[0.2em] text-gold/90 mb-2">Return Date</label>
+            <input type="date" id="returnDate" required
+              class="w-full bg-obsidian border border-gold/25 px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold transition rounded-sm" />
+          </div>
+        </div>
+
+        <button type="submit"
+          class="w-full py-4 bg-gold text-obsidian text-xs uppercase tracking-[0.24em] font-semibold hover:bg-gold-light transition flex items-center justify-center gap-2.5 rounded-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          Confirm Booking on WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal border-t border-gold/20 py-14">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="text-center md:text-left">
+        <p class="font-serif text-xl tracking-[0.2em] gold-gradient-text font-semibold">JBMR CAR'S JAIPUR</p>
+        <p class="text-xs text-ivory/55 mt-2">जय बाबा मोहन राम JBMR • गुर्जर की थड़ी, Jaipur, Rajasthan</p>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a href="https://www.instagram.com/jbmrcars" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2 gold-border text-xs tracking-[0.14em] uppercase text-ivory/80 hover:text-gold hover:border-gold transition rounded-sm">
+          <i data-lucide="instagram" class="w-4 h-4"></i> @jbmrcars
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2 gold-border text-xs tracking-[0.14em] uppercase text-ivory/80 hover:text-gold hover:border-gold transition rounded-sm">
+          <i data-lucide="facebook" class="w-4 h-4"></i> Jbmr Cars
+        </a>
+      </div>
+    </div>
+    <p class="text-center text-[11px] text-ivory/35 mt-10 tracking-wider">© <span id="year"></span> JBMR Car's Jaipur. All rights reserved.</p>
+  </footer>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm px-4">
+    <div class="bg-charcoal gold-border p-8 max-w-md w-full text-center rounded-sm">
+      <div class="w-12 h-12 rounded-full bg-gold/15 border border-gold flex items-center justify-center mx-auto mb-5">
+        <i data-lucide="check" class="w-6 h-6 text-gold"></i>
+      </div>
+      <h3 class="font-serif text-2xl text-ivory mb-2">Reservation Ready</h3>
+      <p id="modalText" class="text-sm text-ivory/70 mb-6 leading-relaxed"></p>
+      <div class="flex gap-3">
+        <button onclick="closeModal()" class="flex-1 py-3 gold-border text-xs uppercase tracking-[0.18em] text-ivory/80 hover:text-gold rounded-sm">Close</button>
+        <a id="waLink" href="#" target="_blank" rel="noopener noreferrer"
+          class="flex-1 py-3 bg-gold text-obsidian text-xs uppercase tracking-[0.18em] font-semibold hover:bg-gold-light rounded-sm">Open WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Replace with your friend's real WhatsApp number (country code + number, no + or spaces)
+    const WHATSAPP_NUMBER = "919876543210";
+
+    const fleet = [
+      {
+        name: "Maruti Swift",
+        category: "hatchback",
+        price: 999,
+        transmission: "Manual",
+        seats: "5 Seats",
+        fuel: "Petrol",
+        image: "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Hyundai i20",
+        category: "hatchback",
+        price: 1299,
+        transmission: "Manual / Auto",
+        seats: "5 Seats",
+        fuel: "Petrol",
+        image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Honda City / Dzire",
+        category: "sedan",
+        price: 1699,
+        transmission: "Manual / Auto",
+        seats: "5 Seats",
+        fuel: "Petrol / CNG",
+        image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Mahindra Scorpio-N",
+        category: "suv",
+        price: 3499,
+        transmission: "Manual / Auto",
+        seats: "7 Seats",
+        fuel: "Diesel",
+        image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Mahindra Thar 4x4",
+        category: "suv",
+        price: 3999,
+        transmission: "Manual / Auto",
+        seats: "4 Seats",
+        fuel: "Diesel / Petrol",
+        image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80"
+      },
+      {
+        name: "Toyota Fortuner",
+        category: "suv",
+        price: 6999,
+        transmission: "Automatic",
+        seats: "7 Seats",
+        fuel: "Diesel",
+        image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80"
+      }
+    ];
+
+    const fleetGrid = document.getElementById("fleetGrid");
+    const carSelect = document.getElementById("carSelect");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+
+    function renderCarOptions() {
+      carSelect.innerHTML = fleet
+        .map(car => `<option value="${car.name} (₹${car.price}/day)">${car.name} — ₹${car.price}/day</option>`)
+        .join("");
+    }
+
+    function renderFleet(filter = "all") {
+      const items = filter === "all" ? fleet : fleet.filter(c => c.category === filter);
+      fleetGrid.innerHTML = items.map(car => `
+        <article class="group bg-charcoal gold-border gold-border-hover transition duration-300 overflow-hidden rounded-sm flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-obsidian">
+            <img src="${car.image}" alt="${car.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90" />
+            <span class="absolute top-3 right-3 px-3 py-1 bg-obsidian/85 gold-border text-[10px] uppercase tracking-[0.2em] text-gold-light">
+              ${car.category}
+            </span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2 mb-3">
+                <h3 class="font-serif text-xl text-ivory tracking-wide">${car.name}</h3>
+                <div class="text-right">
+                  <span class="font-serif text-lg gold-gradient-text font-semibold">₹${car.price}</span>
+                  <span class="block text-[10px] uppercase tracking-[0.14em] text-ivory/50">per day</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3 text-xs text-ivory/60 py-3 border-y border-gold/15">
+                <span>${car.transmission}</span> •
+                <span>${car.seats}</span> •
+                <span>${car.fuel}</span>
+              </div>
+            </div>
+            <button onclick="selectCar('${car.name} (₹${car.price}/day)')"
+              class="mt-5 w-full py-2.5 gold-border text-xs uppercase tracking-[0.2em] text-gold-light hover:bg-gold hover:text-obsidian transition rounded-sm">
+              Select Vehicle
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function selectCar(value) {
+      carSelect.value = value;
+      document.getElementById("book").scrollIntoView({ behavior: "smooth" });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderFleet(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const car = carSelect.value;
+      const pickup = document.getElementById("pickupDate").value;
+      const ret = document.getElementById("returnDate").value;
+
+      const message =
+        `Hello JBMR Car's Jaipur! I'd like to book a car:\n` +
+        `• Name: ${name}\n` +
+        `• Phone: ${phone}\n` +
+        `• Service: ${service}\n` +
+        `• Car: ${car}\n` +
+        `• Pickup: ${pickup}\n` +
+        `• Return: ${ret}\n` +
+        `• Location: Gurjar Ki Thadi, Jaipur`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      document.getElementById("waLink").href = url;
+      document.getElementById("modalText").textContent =
+        `Your inquiry for ${car} (${service}) from ${pickup} to ${ret} is ready to send to JBMR Car's Jaipur on WhatsApp.`;
+      document.getElementById("confirmModal").classList.remove("hidden");
+      document.getElementById("confirmModal").classList.add("flex");
+    });
+
+    function closeModal() {
+      document.getElementById("confirmModal").classList.add("hidden");
+      document.getElementById("confirmModal").classList.remove("flex");
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderCarOptions();
+    renderFleet();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
